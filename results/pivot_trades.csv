@@ -1,0 +1,16 @@
+variant,15m,1d,1h,30m,4h
+ATR-stop,7,0,0,2,1
+HTF-trend on,3,0,0,1,0
+default,7,0,0,2,1
+fibTol 0.10,14,0,3,4,2
+fibTol 0.15 + noVI score>=2,22,0,6,7,2
+fibTol 0.15 + score>=2,71,3,14,28,4
+higher-risk 2%,7,0,0,2,1
+long-only,3,0,0,0,1
+loose (score>=2),18,1,2,5,1
+no-RSI-div,29,0,4,9,1
+no-VI-filter,2,0,0,1,1
+no-score-sizing,7,0,0,2,1
+short-only,4,0,0,2,0
+strict (score>=4),7,0,0,2,1
+tight-SL (XD 0.15),7,0,0,2,1

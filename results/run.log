@@ -1,0 +1,176 @@
+Loading BTC 1-min Bitstamp data...
+  2,630,881 minute bars from 2020-01-07 00:00:00+00:00 → 2025-01-07 00:00:00+00:00
+
+══════════════ Timeframe: 1d ══════════════
+  bars=1,828  range: 2020-01-07 00:00:00+00:00 → 2025-01-07 00:00:00+00:00
+  Buy&Hold over period: net=1170.35%  CAGR=66.22%  MaxDD=-76.46%
+    [               default] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [     strict (score>=4)] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [      loose (score>=2)] trades=  1  WR=  0.0%  PF= 0.00  Net=   -0.01%  MDD=  -0.13%  CAGR=  -0.00%  Sharpe=-0.03  (0.1s)
+    [          no-VI-filter] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [            no-RSI-div] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [              ATR-stop] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [    tight-SL (XD 0.15)] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [          HTF-trend on] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [             long-only] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [            short-only] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [        higher-risk 2%] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [       no-score-sizing] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [           fibTol 0.10] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+    [fibTol 0.15 + score>=2] trades=  3  WR= 33.3%  PF= 0.15  Net=   -0.35%  MDD=  -0.53%  CAGR=  -0.07%  Sharpe=-0.44  (0.1s)
+    [fibTol 0.15 + noVI score>=2] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.1s)
+
+══════════════ Timeframe: 4h ══════════════
+  bars=10,963  range: 2020-01-07 00:00:00+00:00 → 2025-01-07 00:00:00+00:00
+  Buy&Hold over period: net=1225.09%  CAGR=67.63%  MaxDD=-77.11%
+    [               default] trades=  1  WR=100.0%  PF=  inf  Net=    1.25%  MDD=  -0.48%  CAGR=   0.25%  Sharpe= 0.35  (0.4s)
+    [     strict (score>=4)] trades=  1  WR=100.0%  PF=  inf  Net=    1.25%  MDD=  -0.48%  CAGR=   0.25%  Sharpe= 0.35  (0.4s)
+    [      loose (score>=2)] trades=  1  WR=100.0%  PF=  inf  Net=    1.25%  MDD=  -0.48%  CAGR=   0.25%  Sharpe= 0.35  (0.3s)
+    [          no-VI-filter] trades=  1  WR=100.0%  PF=  inf  Net=    0.75%  MDD=  -0.29%  CAGR=   0.15%  Sharpe= 0.34  (0.4s)
+    [            no-RSI-div] trades=  1  WR=100.0%  PF=  inf  Net=    1.25%  MDD=  -0.48%  CAGR=   0.25%  Sharpe= 0.35  (0.3s)
+    [              ATR-stop] trades=  1  WR=100.0%  PF=  inf  Net=    0.83%  MDD=  -0.32%  CAGR=   0.16%  Sharpe= 0.35  (0.3s)
+    [    tight-SL (XD 0.15)] trades=  1  WR=100.0%  PF=  inf  Net=    1.53%  MDD=  -0.58%  CAGR=   0.30%  Sharpe= 0.35  (0.3s)
+    [          HTF-trend on] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.3s)
+    [             long-only] trades=  1  WR=100.0%  PF=  inf  Net=    1.25%  MDD=  -0.48%  CAGR=   0.25%  Sharpe= 0.35  (0.4s)
+    [            short-only] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (0.3s)
+    [        higher-risk 2%] trades=  1  WR=100.0%  PF=  inf  Net=    2.50%  MDD=  -0.95%  CAGR=   0.49%  Sharpe= 0.35  (0.3s)
+    [       no-score-sizing] trades=  1  WR=100.0%  PF=  inf  Net=    1.25%  MDD=  -0.48%  CAGR=   0.25%  Sharpe= 0.35  (0.4s)
+    [           fibTol 0.10] trades=  2  WR= 50.0%  PF= 4.77  Net=    0.98%  MDD=  -0.59%  CAGR=   0.19%  Sharpe= 0.26  (0.3s)
+    [fibTol 0.15 + score>=2] trades=  4  WR= 25.0%  PF= 1.65  Net=    0.47%  MDD=  -0.69%  CAGR=   0.09%  Sharpe= 0.13  (0.3s)
+    [fibTol 0.15 + noVI score>=2] trades=  2  WR= 50.0%  PF= 4.31  Net=    0.57%  MDD=  -0.37%  CAGR=   0.11%  Sharpe= 0.25  (0.3s)
+
+══════════════ Timeframe: 1h ══════════════
+  bars=43,849  range: 2020-01-07 00:00:00+00:00 → 2025-01-07 00:00:00+00:00
+  Buy&Hold over period: net=1257.79%  CAGR=68.45%  MaxDD=-77.22%
+    [               default] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.3s)
+    [     strict (score>=4)] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.4s)
+    [      loose (score>=2)] trades=  2  WR=  0.0%  PF= 0.00  Net=   -0.24%  MDD=  -0.48%  CAGR=  -0.05%  Sharpe=-0.36  (1.4s)
+    [          no-VI-filter] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.4s)
+    [            no-RSI-div] trades=  4  WR= 50.0%  PF= 0.54  Net=   -0.58%  MDD=  -1.34%  CAGR=  -0.12%  Sharpe=-0.20  (1.4s)
+    [              ATR-stop] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.3s)
+    [    tight-SL (XD 0.15)] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.3s)
+    [          HTF-trend on] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.4s)
+    [             long-only] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.4s)
+    [            short-only] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.3s)
+    [        higher-risk 2%] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.3s)
+    [       no-score-sizing] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (1.3s)
+    [           fibTol 0.10] trades=  3  WR= 66.7%  PF= 0.98  Net=   -0.04%  MDD=  -0.47%  CAGR=  -0.01%  Sharpe=-0.04  (1.3s)
+    [fibTol 0.15 + score>=2] trades= 14  WR= 35.7%  PF= 0.38  Net=   -1.45%  MDD=  -2.00%  CAGR=  -0.29%  Sharpe=-0.47  (1.3s)
+    [fibTol 0.15 + noVI score>=2] trades=  6  WR= 50.0%  PF= 0.55  Net=   -0.30%  MDD=  -0.56%  CAGR=  -0.06%  Sharpe=-0.26  (1.3s)
+
+══════════════ Timeframe: 30m ══════════════
+  bars=87,697  range: 2020-01-07 00:00:00+00:00 → 2025-01-07 00:00:00+00:00
+  Buy&Hold over period: net=1258.27%  CAGR=68.46%  MaxDD=-77.22%
+    [               default] trades=  2  WR=  0.0%  PF= 0.00  Net=   -0.79%  MDD=  -0.85%  CAGR=  -0.16%  Sharpe=-0.51  (2.6s)
+    [     strict (score>=4)] trades=  2  WR=  0.0%  PF= 0.00  Net=   -0.79%  MDD=  -0.85%  CAGR=  -0.16%  Sharpe=-0.51  (2.6s)
+    [      loose (score>=2)] trades=  5  WR= 20.0%  PF= 0.07  Net=   -1.33%  MDD=  -1.42%  CAGR=  -0.27%  Sharpe=-0.77  (2.6s)
+    [          no-VI-filter] trades=  1  WR=  0.0%  PF= 0.00  Net=   -0.42%  MDD=  -0.42%  CAGR=  -0.09%  Sharpe=-0.47  (2.6s)
+    [            no-RSI-div] trades=  9  WR= 11.1%  PF= 0.04  Net=   -2.69%  MDD=  -2.85%  CAGR=  -0.54%  Sharpe=-0.92  (2.6s)
+    [              ATR-stop] trades=  2  WR=  0.0%  PF= 0.00  Net=   -0.67%  MDD=  -0.71%  CAGR=  -0.13%  Sharpe=-0.51  (2.6s)
+    [    tight-SL (XD 0.15)] trades=  2  WR=  0.0%  PF= 0.00  Net=   -0.81%  MDD=  -0.87%  CAGR=  -0.16%  Sharpe=-0.51  (2.7s)
+    [          HTF-trend on] trades=  1  WR=  0.0%  PF= 0.00  Net=   -0.71%  MDD=  -0.71%  CAGR=  -0.14%  Sharpe=-0.47  (2.7s)
+    [             long-only] trades=  0  WR=  0.0%  PF= 0.00  Net=    0.00%  MDD=   0.00%  CAGR=   0.00%  Sharpe= 0.00  (2.6s)
+    [            short-only] trades=  2  WR=  0.0%  PF= 0.00  Net=   -0.79%  MDD=  -0.85%  CAGR=  -0.16%  Sharpe=-0.51  (2.6s)
+    [        higher-risk 2%] trades=  2  WR=  0.0%  PF= 0.00  Net=   -1.59%  MDD=  -1.70%  CAGR=  -0.32%  Sharpe=-0.51  (2.7s)
+    [       no-score-sizing] trades=  2  WR=  0.0%  PF= 0.00  Net=   -0.85%  MDD=  -0.95%  CAGR=  -0.17%  Sharpe=-0.53  (2.6s)
+    [           fibTol 0.10] trades=  4  WR=  0.0%  PF= 0.00  Net=   -1.77%  MDD=  -1.77%  CAGR=  -0.36%  Sharpe=-0.97  (2.7s)
+    [fibTol 0.15 + score>=2] trades= 28  WR= 32.1%  PF= 0.49  Net=   -2.88%  MDD=  -3.19%  CAGR=  -0.58%  Sharpe=-0.70  (2.7s)
+    [fibTol 0.15 + noVI score>=2] trades=  7  WR= 14.3%  PF= 0.19  Net=   -1.15%  MDD=  -1.74%  CAGR=  -0.23%  Sharpe=-0.66  (2.8s)
+
+══════════════ Timeframe: 15m ══════════════
+  bars=175,393  range: 2020-01-07 00:00:00+00:00 → 2025-01-07 00:00:00+00:00
+  Buy&Hold over period: net=1259.99%  CAGR=68.51%  MaxDD=-77.26%
+    [               default] trades=  7  WR= 57.1%  PF= 1.92  Net=    0.08%  MDD=  -0.63%  CAGR=   0.01%  Sharpe= 0.04  (5.4s)
+    [     strict (score>=4)] trades=  7  WR= 57.1%  PF= 1.92  Net=    0.08%  MDD=  -0.63%  CAGR=   0.01%  Sharpe= 0.04  (5.2s)
+    [      loose (score>=2)] trades= 18  WR= 50.0%  PF= 0.98  Net=   -0.44%  MDD=  -0.89%  CAGR=  -0.09%  Sharpe=-0.15  (5.4s)
+    [          no-VI-filter] trades=  2  WR= 50.0%  PF= 0.70  Net=   -0.08%  MDD=  -0.28%  CAGR=  -0.02%  Sharpe=-0.13  (5.4s)
+    [            no-RSI-div] trades= 29  WR= 34.5%  PF= 0.55  Net=   -3.27%  MDD=  -3.92%  CAGR=  -0.66%  Sharpe=-0.57  (5.4s)
+    [              ATR-stop] trades=  7  WR= 57.1%  PF= 1.96  Net=    0.06%  MDD=  -0.48%  CAGR=   0.01%  Sharpe= 0.05  (5.4s)
+    [    tight-SL (XD 0.15)] trades=  7  WR= 57.1%  PF= 2.10  Net=    0.13%  MDD=  -0.67%  CAGR=   0.03%  Sharpe= 0.07  (5.3s)
+    [          HTF-trend on] trades=  3  WR=  0.0%  PF= 0.00  Net=   -0.46%  MDD=  -0.49%  CAGR=  -0.09%  Sharpe=-0.34  (5.4s)
+    [             long-only] trades=  3  WR= 66.7%  PF= 2.76  Net=    0.02%  MDD=  -0.43%  CAGR=   0.00%  Sharpe= 0.01  (5.3s)
+    [            short-only] trades=  4  WR= 50.0%  PF= 1.70  Net=    0.06%  MDD=  -0.49%  CAGR=   0.01%  Sharpe= 0.04  (5.2s)
+    [        higher-risk 2%] trades=  7  WR= 57.1%  PF= 1.92  Net=    0.15%  MDD=  -1.25%  CAGR=   0.03%  Sharpe= 0.04  (5.4s)
+    [       no-score-sizing] trades=  7  WR= 57.1%  PF= 2.34  Net=    0.22%  MDD=  -0.90%  CAGR=   0.04%  Sharpe= 0.08  (5.2s)
+    [           fibTol 0.10] trades= 14  WR= 42.9%  PF= 0.73  Net=   -1.11%  MDD=  -1.66%  CAGR=  -0.22%  Sharpe=-0.33  (5.3s)
+    [fibTol 0.15 + score>=2] trades= 71  WR= 32.4%  PF= 0.49  Net=   -8.60%  MDD=  -8.60%  CAGR=  -1.78%  Sharpe=-1.12  (5.4s)
+    [fibTol 0.15 + noVI score>=2] trades= 22  WR= 36.4%  PF= 0.42  Net=   -2.12%  MDD=  -2.31%  CAGR=  -0.43%  Sharpe=-0.83  (5.4s)
+
+✓ Saved full table → results/all_results.csv (75 rows)
+
+══════════════ Aggregate by Variant (averaged across timeframes) ══════════════
+                             n  trades_avg  win_rate_avg  net_pct_avg  mdd_pct_avg  cagr_avg  sharpe_avg  pf_avg
+variant                                                                                                         
+long-only                    5         0.8         33.33         0.25        -0.18      0.05        0.07    0.69
+higher-risk 2%               5         2.0         31.43         0.21        -0.78      0.04       -0.02    0.48
+tight-SL (XD 0.15)           5         2.0         31.43         0.17        -0.43      0.03       -0.02    0.53
+no-score-sizing              5         2.0         31.43         0.12        -0.46      0.02       -0.02    0.58
+strict (score>=4)            5         2.0         31.43         0.11        -0.39      0.02       -0.02    0.48
+default                      5         2.0         31.43         0.11        -0.39      0.02       -0.02    0.48
+no-VI-filter                 5         0.8         30.00         0.05        -0.20      0.01       -0.05    0.18
+ATR-stop                     5         2.0         31.43         0.04        -0.30      0.01       -0.02    0.49
+short-only                   5         1.2         10.00        -0.15        -0.27     -0.03       -0.09    0.34
+loose (score>=2)             5         5.4         34.00        -0.16        -0.68     -0.03       -0.19    0.26
+HTF-trend on                 5         0.8          0.00        -0.23        -0.24     -0.05       -0.16    0.00
+fibTol 0.10                  5         4.6         31.90        -0.39        -0.90     -0.08       -0.21    1.30
+fibTol 0.15 + noVI score>=2  5         7.4         30.13        -0.60        -1.00     -0.12       -0.30    1.10
+no-RSI-div                   5         8.6         39.12        -1.06        -1.72     -0.22       -0.27    0.28
+fibTol 0.15 + score>=2       5        24.0         31.72        -2.56        -3.00     -0.53       -0.52    0.63
+
+══════════════ Aggregate by Timeframe × Variant ══════════════
+Net Profit % matrix:
+timeframe                     15m    1d    1h   30m    4h
+variant                                                  
+ATR-stop                     0.06  0.00  0.00 -0.67  0.83
+HTF-trend on                -0.46  0.00  0.00 -0.71  0.00
+default                      0.08  0.00  0.00 -0.79  1.25
+fibTol 0.10                 -1.11  0.00 -0.04 -1.77  0.98
+fibTol 0.15 + noVI score>=2 -2.12  0.00 -0.30 -1.15  0.57
+fibTol 0.15 + score>=2      -8.60 -0.35 -1.45 -2.88  0.47
+higher-risk 2%               0.15  0.00  0.00 -1.59  2.50
+long-only                    0.02  0.00  0.00  0.00  1.25
+loose (score>=2)            -0.44 -0.01 -0.24 -1.33  1.25
+no-RSI-div                  -3.27  0.00 -0.58 -2.69  1.25
+no-VI-filter                -0.08  0.00  0.00 -0.42  0.75
+no-score-sizing              0.22  0.00  0.00 -0.85  1.25
+short-only                   0.06  0.00  0.00 -0.79  0.00
+strict (score>=4)            0.08  0.00  0.00 -0.79  1.25
+tight-SL (XD 0.15)           0.13  0.00  0.00 -0.81  1.53
+
+Trade count matrix:
+timeframe                    15m  1d  1h  30m  4h
+variant                                          
+ATR-stop                       7   0   0    2   1
+HTF-trend on                   3   0   0    1   0
+default                        7   0   0    2   1
+fibTol 0.10                   14   0   3    4   2
+fibTol 0.15 + noVI score>=2   22   0   6    7   2
+fibTol 0.15 + score>=2        71   3  14   28   4
+higher-risk 2%                 7   0   0    2   1
+long-only                      3   0   0    0   1
+loose (score>=2)              18   1   2    5   1
+no-RSI-div                    29   0   4    9   1
+no-VI-filter                   2   0   0    1   1
+no-score-sizing                7   0   0    2   1
+short-only                     4   0   0    2   0
+strict (score>=4)              7   0   0    2   1
+tight-SL (XD 0.15)             7   0   0    2   1
+
+Win rate % matrix:
+timeframe                     15m    1d    1h   30m     4h
+variant                                                   
+ATR-stop                     57.1   0.0   0.0   0.0  100.0
+HTF-trend on                  0.0   0.0   0.0   0.0    0.0
+default                      57.1   0.0   0.0   0.0  100.0
+fibTol 0.10                  42.9   0.0  66.7   0.0   50.0
+fibTol 0.15 + noVI score>=2  36.4   0.0  50.0  14.3   50.0
+fibTol 0.15 + score>=2       32.4  33.3  35.7  32.1   25.0
+higher-risk 2%               57.1   0.0   0.0   0.0  100.0
+long-only                    66.7   0.0   0.0   0.0  100.0
+loose (score>=2)             50.0   0.0   0.0  20.0  100.0
+no-RSI-div                   34.5   0.0  50.0  11.1  100.0
+no-VI-filter                 50.0   0.0   0.0   0.0  100.0
+no-score-sizing              57.1   0.0   0.0   0.0  100.0
+short-only                   50.0   0.0   0.0   0.0    0.0
+strict (score>=4)            57.1   0.0   0.0   0.0  100.0
+tight-SL (XD 0.15)           57.1   0.0   0.0   0.0  100.0
